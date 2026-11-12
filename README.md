@@ -36,6 +36,7 @@ A two-minute pass before you call a mix finished:
 - [The mono mix check](https://phonecast.app/mono-mix-check) - phase cancellation and width that vanishes.
 - [Getting the vocal right on a phone](https://phonecast.app/vocals-on-phone-speakers) - buried and harsh vocals.
 - [The mix check checklist](https://phonecast.app/mix-check-checklist) - phone, earbuds, car, laptop, mono, low volume.
+- [Why mixes fail on phone speakers, technical note (Zenodo, DOI 10.5281/zenodo.24153674)](https://doi.org/10.5281/zenodo.24153674) - the acoustics behind phone-speaker mix translation, with a listening protocol and sources.
 - [Mixing For Mobile, Sound On Sound](https://www.soundonsound.com/techniques/mixing-mobile) - mixing for small and mono playback systems.
 
 ## Loudness and streaming

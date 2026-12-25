@@ -44,6 +44,7 @@ A two-minute pass before you call a mix finished:
 - [Loudness normalization on Spotify](https://support.spotify.com/artists/article/loudness-normalization/) - Spotify's own guidance (about −14 LUFS by default).
 - [Why your mix sounds quiet on a phone](https://phonecast.app/loudness-on-phones) - LUFS counts bass the phone can't play.
 - [ITU-R BS.1770](https://www.itu.int/rec/R-REC-BS.1770) - the loudness measurement standard behind LUFS.
+- [Online loudness meter](https://theaudiostuff.com/tools/loudness-meter/) - integrated LUFS, true peak and loudness range of a file, read in the browser. Free, nothing uploaded.
 
 ## Ways to hear your mix on a phone
 
